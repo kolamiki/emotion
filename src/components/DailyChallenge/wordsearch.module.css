@@ -246,9 +246,9 @@
 }
 
 .cellSelected {
-  background: rgba(108, 43, 217, 0.35) !important;
+  background: var(--primary-alpha-35) !important;
   border-color: var(--primary) !important;
-  color: var(--primary-dark, #5b21b6) !important;
+  color: var(--primary-dark) !important;
   transform: scale(1.05);
 }
 

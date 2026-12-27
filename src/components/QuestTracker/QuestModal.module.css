@@ -1,4 +1,4 @@
-﻿.modalOverlay {
+.modalOverlay {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.4);
@@ -57,7 +57,7 @@
   height: 40px;
   border-radius: 12px;
   background: var(--primary-lighter);
-  border: 1px solid rgba(108,43,217,0.15);
+  border: 1px solid var(--primary-alpha-18);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -129,7 +129,7 @@
 
 .progressBarFill {
   height: 100%;
-  background: linear-gradient(90deg, #6c2bd9 0%, #8b5cf6 100%);
+  background: var(--primary);
   border-radius: 999px;
   transition: width 0.4s ease-out;
 }
@@ -171,8 +171,8 @@
 }
 
 .stageCardActive {
-  border-color: rgba(108,43,217,0.4);
-  box-shadow: 0 4px 16px rgba(108, 43, 217, 0.06), 0 0 0 1px #ddd6fe;
+  border-color: var(--primary-alpha-35);
+  box-shadow: var(--shadow-sm), 0 0 0 1px var(--primary-alpha-18);
 }
 
 .stageCardCompleted {
@@ -220,18 +220,18 @@
 }
 
 .stageCardActive .stageNumberBadge {
-  background: #6c2bd9;
+  background: var(--primary);
   color: #ffffff;
 }
 
 .stageCardCompleted .stageNumberBadge {
-  background: #059669;
+  background: var(--success);
   color: #ffffff;
 }
 
 .stageCardLocked .stageNumberBadge {
-  background: #f1f5f9;
-  color: #94a3b8;
+  background: var(--gray-100);
+  color: var(--text-muted);
 }
 
 .stageInfo {
@@ -276,7 +276,7 @@
 .statusPillActive {
   background: var(--primary-lighter);
   color: var(--primary);
-  border: 1px solid rgba(108,43,217,0.2);
+  border: 1px solid var(--primary-alpha-18);
 }
 
 .statusPillCompleted {
@@ -374,7 +374,7 @@
   font-size: 0.74rem;
   color: var(--primary);
   background: var(--primary-lighter);
-  border: 1px solid rgba(108,43,217,0.15);
+  border: 1px solid var(--primary-alpha-18);
   padding: 3px 9px;
   border-radius: 6px;
   margin-top: 6px;

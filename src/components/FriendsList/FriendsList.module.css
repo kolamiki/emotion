@@ -46,8 +46,8 @@
 }
 
 .searchInput:focus {
-  border-color: var(--primary, #6c2bd9);
-  box-shadow: 0 0 0 3px rgba(108, 43, 217, 0.15);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-alpha-18);
 }
 
 .clearSearchBtn {

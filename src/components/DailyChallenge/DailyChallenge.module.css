@@ -39,7 +39,7 @@
   height: 44px;
   border-radius: 12px;
   background: var(--gray-100, #f3f4f6);
-  color: var(--primary, #6c2bd9);
+  color: var(--primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -267,7 +267,7 @@
 .progressBar {
   height: 100%;
   border-radius: 999px;
-  background: var(--primary, #6c2bd9);
+  background: var(--primary);
   transition: width 0.3s ease;
 }
 
@@ -422,7 +422,7 @@
 }
 
 .metaStatusCompleted {
-  color: var(--primary, #6c2bd9);
+  color: var(--primary);
   font-weight: 600;
   display: inline-flex;
   align-items: center;
@@ -451,12 +451,12 @@
 }
 
 .btnPrimary {
-  background: var(--primary, #6c2bd9);
+  background: var(--primary);
   color: #ffffff;
 }
 
 .btnPrimary:hover {
-  background: var(--primary-dark, #5521b5);
+  background: var(--primary-dark);
 }
 
 .btnSecondary {
@@ -533,7 +533,7 @@
 }
 
 .startPlayBtn {
-  background: var(--primary, #6c2bd9);
+  background: var(--primary);
   color: #ffffff;
   font-weight: 600;
   font-size: 0.95rem;
@@ -544,7 +544,7 @@
 }
 
 .startPlayBtn:hover {
-  background: var(--primary-dark, #5521b5);
+  background: var(--primary-dark);
   transform: translateY(-1px);
 }
 

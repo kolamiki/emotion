@@ -51,13 +51,13 @@
 }
 
 .toastStage .toastIconWrap {
-  background: #f5f3ff;
-  color: #6c2bd9;
+  background: var(--primary-lighter);
+  color: var(--primary);
 }
 
 .toastSubtask .toastIconWrap {
-  background: #ecfdf5;
-  color: #059669;
+  background: var(--success-light);
+  color: var(--success);
 }
 
 .toastBody {
@@ -74,11 +74,11 @@
 }
 
 .toastStage .toastCategory {
-  color: #6c2bd9;
+  color: var(--primary);
 }
 
 .toastSubtask .toastCategory {
-  color: #059669;
+  color: var(--success);
 }
 
 .toastTitle {
