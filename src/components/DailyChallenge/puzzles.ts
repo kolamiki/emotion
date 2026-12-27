@@ -1,4 +1,4 @@
-﻿export type PuzzleType =
+export type PuzzleType =
   | 'sudoku'
   | 'crossword'
   | 'wordsearch'
@@ -83,7 +83,7 @@ export const PUZZLE_CATEGORIES: PuzzleCategoryMeta[] = [
   { type: 'architect', title: 'Bombowa Szkoła', shortDesc: 'Matematyka dyskretna & Saper', categoryTag: 'Dedukcja', accentColor: '#DC2626' },
   { type: 'crossword', title: 'Krzyżówka', shortDesc: 'Technologia & Internet', categoryTag: 'Słownictwo', accentColor: '#4F46E5' },
   { type: 'sudoku', title: 'Sudoku', shortDesc: 'Kombinatoryka & Liczby 9x9', categoryTag: 'Logika', accentColor: '#0D9488' },
-  { type: 'wordsearch', title: 'Wykreślanka', shortDesc: 'Spostrzegawczość & Analiza tekstu', categoryTag: 'Percepcja', accentColor: '#7C3AED' },
+  { type: 'wordsearch', title: 'Wykreślanka', shortDesc: 'Spostrzegawczość & Analiza tekstu', categoryTag: 'Percepcja', accentColor: '#2563EB' },
   { type: 'rebus', title: 'Rebus', shortDesc: 'Skojarzenia, popkultura i kino', categoryTag: 'Kojarzenie', accentColor: '#D97706' },
   { type: 'quiz', title: 'Quiz Wiedzy', shortDesc: 'Nauka, kultura i historia', categoryTag: 'Wiedza', accentColor: '#DB2777' },
   { type: 'memory', title: 'Memory', shortDesc: 'Pamięć robocza & Symbole', categoryTag: 'Pamięć', accentColor: '#0284C7' },

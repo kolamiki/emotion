@@ -200,16 +200,17 @@
 }
 
 .cardBack {
-  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  background: var(--primary);
   color: white;
   border: 2px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 4px 10px rgba(108, 43, 217, 0.2);
-  transition: transform 0.15s ease;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
 }
 
 .cardContainer:hover:not(.cardFlipped) .cardBack {
+  background: var(--primary-dark);
   transform: scale(1.04);
-  box-shadow: 0 6px 16px rgba(108, 43, 217, 0.35);
+  box-shadow: var(--shadow-md);
 }
 
 .cardBackIcon {

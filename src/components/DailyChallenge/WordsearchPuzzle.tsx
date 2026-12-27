@@ -18,8 +18,8 @@ interface WordsearchPuzzleProps {
 const HINT_PENALTY = 15;
 
 const HIGHLIGHT_COLORS = [
-  'rgba(108, 43, 217, 0.4)',
-  'rgba(16, 185, 129, 0.4)',
+  'rgba(29, 91, 214, 0.35)',
+  'rgba(16, 185, 129, 0.38)',
   'rgba(234, 179, 8, 0.45)',
   'rgba(239, 68, 68, 0.4)',
   'rgba(59, 130, 246, 0.4)',

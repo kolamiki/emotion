@@ -17,11 +17,10 @@
 .spotlightHighlight {
   position: fixed;
   border-radius: 16px;
-  border: 2px solid #8b5cf6;
+  border: 2px solid var(--primary-light);
   box-shadow: 
-    0 0 0 9999px rgba(15, 23, 42, 0.65),
-    0 0 24px rgba(139, 92, 246, 0.45),
-    inset 0 0 16px rgba(139, 92, 246, 0.15);
+    0 0 0 9999px rgba(10, 10, 12, 0.65),
+    0 0 20px var(--primary-alpha-35);
   z-index: 10001;
   pointer-events: none;
   transition: top 0.32s cubic-bezier(0.16, 1, 0.3, 1),
@@ -34,18 +33,16 @@
 
 @keyframes pulseGlow {
   0%, 100% {
-    border-color: #8b5cf6;
+    border-color: var(--primary);
     box-shadow: 
-      0 0 0 9999px rgba(15, 23, 42, 0.65),
-      0 0 24px rgba(139, 92, 246, 0.4),
-      inset 0 0 12px rgba(139, 92, 246, 0.1);
+      0 0 0 9999px rgba(10, 10, 12, 0.65),
+      0 0 18px var(--primary-alpha-35);
   }
   50% {
-    border-color: #a78bfa;
+    border-color: var(--primary-light);
     box-shadow: 
-      0 0 0 9999px rgba(15, 23, 42, 0.65),
-      0 0 32px rgba(167, 139, 250, 0.6),
-      inset 0 0 20px rgba(167, 139, 250, 0.25);
+      0 0 0 9999px rgba(10, 10, 12, 0.65),
+      0 0 26px var(--primary-alpha-45);
   }
 }
 
@@ -55,11 +52,8 @@
   z-index: 10002;
   background: var(--bg-panel);
   border-radius: 18px;
-  border: 1px solid rgba(139, 92, 246, 0.28);
-  box-shadow: 
-    0 20px 50px -10px rgba(0, 0, 0, 0.4),
-    0 0 0 1px rgba(0, 0, 0, 0.06),
-    0 8px 24px -4px rgba(139, 92, 246, 0.2);
+  border: var(--border-light);
+  box-shadow: var(--shadow-xl);
   padding: 22px;
   color: var(--text-primary);
   box-sizing: border-box;
@@ -107,7 +101,7 @@
   letter-spacing: 0.5px;
   color: var(--primary);
   background: var(--primary-lighter);
-  border: 1px solid rgba(108, 43, 217, 0.2);
+  border: 1px solid var(--primary-alpha-18);
   padding: 3px 8px;
   border-radius: 999px;
 }
@@ -158,7 +152,7 @@
   height: 40px;
   border-radius: 12px;
   background: var(--primary-lighter);
-  border: 1px solid rgba(108, 43, 217, 0.2);
+  border: 1px solid var(--primary-alpha-18);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -223,7 +217,7 @@
 
 .dotActive {
   width: 22px;
-  background: linear-gradient(135deg, #7c3aed, #6c2bd9);
+  background: var(--primary);
 }
 
 /* Actions */
@@ -280,7 +274,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: linear-gradient(135deg, #7c3aed, #6c2bd9);
+  background: var(--primary);
   border: none;
   color: #ffffff;
   font-size: 0.86rem;
@@ -288,15 +282,16 @@
   cursor: pointer;
   padding: 8px 18px;
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(108, 43, 217, 0.28);
+  box-shadow: var(--shadow-sm);
   white-space: nowrap;
   flex-shrink: 0;
-  transition: all 0.15s ease;
+  transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .nextBtn:hover {
+  background: var(--primary-dark);
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(108, 43, 217, 0.38);
+  box-shadow: var(--shadow-md);
 }
 
 .nextBtn:active {

@@ -64,25 +64,25 @@
 
 .folderTab:hover {
   z-index: 60 !important;
-  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.55), 0 0 0 1.5px #8b5cf6;
-  border-color: #8b5cf6 !important;
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-light) !important;
 }
 
 .folderTabUnread {
-  animation: folderTabPurplePulse 1.4s infinite ease-in-out;
-  border-color: #a78bfa !important;
+  animation: folderTabUnreadPulse 1.6s infinite ease-in-out;
+  border-color: var(--primary-light) !important;
 }
 
-@keyframes folderTabPurplePulse {
+@keyframes folderTabUnreadPulse {
   0%, 100% {
     background: var(--bg-chat-minimized);
-    border-color: rgba(139, 92, 246, 0.6);
-    box-shadow: 0 -4px 12px rgba(124, 58, 237, 0.35), 0 0 6px rgba(124, 58, 237, 0.25);
+    border-color: var(--primary-alpha-35);
+    box-shadow: var(--shadow-chat-minimized);
   }
   50% {
-    background: linear-gradient(180deg, rgba(124, 58, 237, 0.3) 0%, rgba(108, 43, 217, 0.2) 100%), var(--bg-chat-minimized);
-    border-color: #c4b5fd;
-    box-shadow: 0 -4px 20px rgba(139, 92, 246, 0.65), 0 0 16px rgba(124, 58, 237, 0.75);
+    background: var(--primary-lighter);
+    border-color: var(--primary);
+    box-shadow: 0 -3px 14px var(--primary-alpha-25);
   }
 }
 
@@ -99,7 +99,7 @@
   border-radius: 50%;
   object-fit: cover;
   display: block;
-  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  border: 1.5px solid var(--gray-200);
 }
 
 .folderTabOnline {
@@ -110,7 +110,7 @@
   height: 8px;
   border-radius: 50%;
   background: var(--success);
-  border: 1.5px solid #1E2232;
+  border: 1.5px solid var(--bg-chat-minimized);
 }
 
 .folderTabName {
